@@ -1,0 +1,2 @@
+# limination-of-ambiguity-left-recursion-and-left-factoring
+Elimination of Ambiguity, Left Recursion, and Left Factoring are grammar transformation techniques used to make a contextfree grammar suitable for efficient parsing.They ensure each string has unique parse tree, prevent infinite recursion in top down parsers and remove common prefixes so parsing decisions can be made using  single lookahead symbol.
